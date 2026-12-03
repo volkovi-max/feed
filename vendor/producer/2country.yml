@@ -11,7 +11,7 @@
             <offer id="Ilyaqa1235011" available="true">
                 <categoryId>1</categoryId>
                 <price>1</price>
-                <name>QA букет — оба тега</name>
+                <name>две страны</name>
                 <description>изменил ссылку</description>
                 <picture>https://zvettorg.ru/upload/dev2fun.imagecompress/webp/iblock/ccb/5ndj9q1l1103ix70t0dna3yamogabkw7.webp</picture>
                 <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
@@ -22,6 +22,7 @@
                 <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
                 <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
                 <manufacturer>ООО «Мастерская»</manufacturer>
+                <country_of_origin>RU</country_of_origin>
                 <country_of_origin>RU</country_of_origin>
             </offer>
         </offers>
