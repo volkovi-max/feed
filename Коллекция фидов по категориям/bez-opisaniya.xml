@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-04T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин Flowwow</name>
+    <company>ООО «Тестовые цветы»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="1">Цветы</category>
+    </categories>
+    <offers>
+      <offer id="FLOWERSFULL002" available="true">
+        <categoryId>1</categoryId>
+        <name>Мин поля цветы</name>
+        <price>3500</price>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <param name="Ширина, см">25</param>
+        <param name="Высота, см">40</param>
+        <consist name="Роза" unit="шт">7</consist>
+        <minorder>1</minorder>
+        <qty>12</qty>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
