@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-04T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин Flowwow</name>
+    <company>ООО «Тестовые цветы»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="1">Цветы</category>
+    </categories>
+    <offers>
+      <!-- Товар с остатком. Для остатков используйте один из тегов: qty, count, amount или quantity. -->
+      <offer id="FLOWERSFULL001" available="true">
+        <url>https://flowwow.com/flowers/</url>
+        <categoryId>1</categoryId>
+        <name>Тестовый букет из 11 роз</name>
+        <currencyId>RUR</currencyId>
+        <price>4900</price>
+        <oldprice>5500</oldprice>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <description>Букет из одиннадцати роз с лентой.</description>
+        <param name="Ширина, см">30</param>
+        <param name="Высота, см">45</param>
+        <param name="Длина, см">30</param>
+        <consist name="Роза" unit="шт">11</consist>
+        <consist name="Лента" unit="шт">1</consist>
+        <weight>0.8</weight>
+        <qty>12</qty>
+        <minorder>2</minorder>
+        <!-- true для подключённого СДЭК. В этом случае требуются вес и все три размера. -->
+        <delivery>false</delivery>
+        <adult>false</adult>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовые цветы»</manufacturer>
+      </offer>
+      <!-- Товар на заказ. maxorder проверяйте на магазине и в подкатегории, где доступно поле «Максимум в заказе». -->
+      <offer id="FLOWERSFULL002" available="true">
+        <categoryId>1</categoryId>
+        <name>Тестовый букет из 7 роз на заказ</name>
+        <price>3500</price>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <description>Букет из семи роз, собирается после заказа.</description>
+        <param name="Ширина, см">25</param>
+        <param name="Высота, см">40</param>
+        <consist name="Роза" unit="шт">7</consist>
+        <minorder>1</minorder>
+        <maxorder>3</maxorder>
+        <production_time>45</production_time>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
+    
