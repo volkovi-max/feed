@@ -39,6 +39,7 @@
         <consist name="Яблоко" unit="шт">3</consist>
         <consist name="Апельсин" unit="шт">3</consist>
         <production_time>45</production_time>
+        <description>Фруктовый букет из яблок, апельсинов и нектаринов в декоративной упаковке.</description>
         <minorder>1</minorder>
       </offer>
     </offers>
