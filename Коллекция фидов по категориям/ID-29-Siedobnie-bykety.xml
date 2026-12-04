@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-04T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин Flowwow</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="29">Съедобные букеты</category>
+    </categories>
+    <offers>
+        <offer id="EDIBLEMAX001">
+        <categoryId>29</categoryId>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/24/1730881039_53818424.jpg</picture>
+        <name>Макс фид съедобный букет</name>
+        <price>4000</price>
+        <oldprice>5000</oldprice>
+        <weight>1.5</weight>
+        <description>Фруктовый букет из яблок, апельсинов и нектаринов в декоративной упаковке.</description>
+        <param name="Ширина, см">35</param>
+        <param name="Высота, см">45</param>
+        <production_time>60</production_time>
+        <consist name="Яблоко" unit="шт">3</consist>
+        <consist name="Апельсин" unit="шт">3</consist>
+        <consist name="Нектарин" unit="шт">3</consist>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый магазин»</manufacturer>
+        <minorder>1</minorder>
+        <compliance_document_type>4</compliance_document_type>
+        <adult>false</adult>
+        <minorder>1</minorder>
+      </offer>
+      <offer id="EDIBLEMIN001">
+        <categoryId>29</categoryId>
+        <name>Мин фид съедобный букет</name>
+        <price>2900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/24/1730881039_53818424.jpg</picture>
+        <param name="Ширина, см">25</param>
+        <param name="Высота, см">30</param>
+        <consist name="Яблоко" unit="шт">3</consist>
+        <consist name="Апельсин" unit="шт">3</consist>
+        <production_time>45</production_time>
+        <minorder>1</minorder>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
