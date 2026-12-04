@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-04T12:00:00+07:00">
+  <shop>
+    <name>Тестовая кондитерская</name>
+    <company>ООО «Тестовая кондитерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="3">Кондитерские и пекарни</category>
+    </categories>
+    <offers>
+      <offer id="BAKERYMAX001" available="true">
+        <categoryId>3</categoryId>
+        <name>Тестовый бенто-торт «Три шоколада»</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/60/1733262172_14535360.jpg</picture>
+        <description>Бенто-торт с шоколадным бисквитом и муссом из трёх видов шоколада.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливочное масло, белый, молочный и тёмный шоколад, сливки, желатин.</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая кондитерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document_type>4</compliance_document_type>
+      </offer>
+      <offer id="BAKERYMIN001">
+        <categoryId>3</categoryId>
+        <name>Тестовый бенто-торт «Шоколадный»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Шоколадный бенто-торт с кремом.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки, сливочное масло.</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
