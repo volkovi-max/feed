@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин шаров</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="34">Воздушные шары</category>
+    </categories>
+    <offers>
+      <offer id="BALLOONMAX001" available="true">
+        <categoryId>34</categoryId>
+        <name>Тестовый фонтан «Звёзды и сердца»</name>
+        <price>4800</price>
+        <oldprice>6000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/35/1664544679_84802235.jpg</picture>
+        <description>Фонтан из фольгированных шаров в форме звёзд и сердец с грузиком.</description>
+        <param name="Ширина, см">100</param>
+        <param name="Высота, см">160</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый магазин»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+        <gender>дети</gender>
+      </offer>
+      <offer id="BALLOONMIN001">
+        <categoryId>34</categoryId>
+        <name>Тестовый фонтан из фольгированных шаров</name>
+        <price>4500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/35/1664544679_84802235.jpg</picture>
+        <description>Фонтан из фольгированных шаров с грузиком.</description>
+        <param name="Ширина, см">100</param>
+        <param name="Высота, см">160</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
