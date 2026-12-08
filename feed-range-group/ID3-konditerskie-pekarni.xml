@@ -27,7 +27,7 @@
         <adult>false</adult>
         <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
         <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
-        <compliance_document type="3">https://nsi.eaeunion.org/portal/>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
         <compliance_document type="4"/>  
       </offer>
       <offer id="BAKERYMIN001">
@@ -43,7 +43,7 @@
         <qty>12</qty>
         <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
         <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
-        <compliance_document type="3">https://nsi.eaeunion.org/portal/>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
         <compliance_document type="4"/>  
         <minorder>1</minorder>
       </offer>
