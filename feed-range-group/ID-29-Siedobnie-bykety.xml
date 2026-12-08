@@ -25,7 +25,10 @@
         <country_of_origin>RU</country_of_origin>
         <manufacturer>ООО «Тестовый магазин»</manufacturer>
         <minorder>1</minorder>
-        <compliance_document_type>4</compliance_document_type>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>  
         <adult>false</adult>
         <minorder>1</minorder>
       </offer>
@@ -40,6 +43,7 @@
         <consist name="Апельсин" unit="шт">3</consist>
         <production_time>45</production_time>
         <description>Фруктовый букет из яблок, апельсинов и нектаринов в декоративной упаковке.</description>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
         <minorder>1</minorder>
       </offer>
     </offers>
