@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин растений</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="3">Комнатные растения</category>
+    </categories>
+    <offers>
+      <offer id="PLANTMAX001" available="true">
+        <categoryId>3</categoryId>
+        <name>Тестовая орхидея фаленопсис в горшке</name>
+        <price>3200</price>
+        <oldprice>4000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/41/1776337570_43528541.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/62/1776337570_63187962.jpg</picture>
+        <description>Орхидея фаленопсис в прозрачном горшке.</description>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <watering_frequency unit="неделя">1</watering_frequency>
+        <delivery>true</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый питомник»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PLANTMIN001">
+        <categoryId>3</categoryId>
+        <name>Тестовая орхидея в горшке</name>
+        <price>2500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/41/1776337570_43528541.jpg</picture>
+        <description>Комнатная орхидея в горшке.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <watering_frequency unit="неделя">1</watering_frequency>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
