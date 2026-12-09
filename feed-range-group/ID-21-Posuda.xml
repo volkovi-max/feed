@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин посуды</name>
+    <company>ООО «Тестовая керамика»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="21">Посуда</category>
+    </categories>
+    <offers>
+      <offer id="DISHMAX001" available="true">
+        <categoryId>21</categoryId>
+        <name>Тестовая глазурованная кружка ручной работы</name>
+        <price>1200</price>
+        <oldprice>1500</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1795711299_54712630.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/87/1795711300_43391387.jpg</picture>
+        <description>Керамическая кружка с ручкой и глазурованной поверхностью.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">9</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая керамика»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="DISHMIN001">
+        <categoryId>21</categoryId>
+        <name>Тестовая керамическая кружка</name>
+        <price>850</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1795711299_54712630.jpg</picture>
+        <description>Керамическая кружка для чая и кофе.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">9</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
