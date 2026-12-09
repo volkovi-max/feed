@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин товаров 18+</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="35">Товары 18+</category>
+    </categories>
+    <offers>
+      <offer id="ADULTMAX001" available="true">
+        <categoryId>35</categoryId>
+        <name>Тестовый набор латексных презервативов</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/6/6f/Lifestyles_condom_package.jpg</picture>
+        <description>Латексные презервативы в индивидуальной упаковке.</description>
+        <material>Латекс</material>
+        <param name="Ширина, см">6</param>
+        <param name="Высота, см">6</param>
+        <weight>0.02</weight>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый изготовитель»</manufacturer>
+        <adult>true</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="ADULTMIN001">
+        <categoryId>35</categoryId>
+        <name>Тестовые латексные презервативы</name>
+        <price>350</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/6/6f/Lifestyles_condom_package.jpg</picture>
+        <description>Латексное изделие в индивидуальной упаковке.</description>
+        <material>Латекс</material>
+        <param name="Ширина, см">6</param>
+        <param name="Высота, см">6</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <adult>true</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
