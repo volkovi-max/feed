@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовая мастерская украшений</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="8">Украшения</category>
+    </categories>
+    <offers>
+      <offer id="JEWELRYMAX001" available="true">
+        <categoryId>8</categoryId>
+        <name>Тестовые серьги из полимерной глины «Акцент»</name>
+        <price>1200</price>
+        <oldprice>1500</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/76/1774012995_69521776.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/66/1774012995_28172666.jpg</picture>
+        <description>Пара серёг ручной работы с геометрическим рисунком.</description>
+        <material>Полимерная глина</material>
+        <param name="Ширина, см">2</param>
+        <param name="Высота, см">4</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="JEWELRYMIN001">
+        <categoryId>8</categoryId>
+        <name>Тестовые серьги из полимерной глины</name>
+        <price>900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/76/1774012995_69521776.jpg</picture>
+        <description>Пара серёг ручной работы из полимерной глины.</description>
+        <material>Полимерная глина</material>
+        <param name="Ширина, см">2</param>
+        <param name="Высота, см">4</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
