@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин декора</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="17">Декор</category>
+    </categories>
+    <offers>
+      <offer id="DECORMAX001" available="true">
+        <categoryId>17</categoryId>
+        <name>Тестовая терракотовая ваза ручной работы</name>
+        <price>3200</price>
+        <oldprice>4000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/29/1766926161_21626929.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1766926161_11857990.jpg</picture>
+        <description>Керамическая ваза с глазурью для интерьерных композиций.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">14</param>
+        <param name="Высота, см">24</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="DECORMIN001">
+        <categoryId>17</categoryId>
+        <name>Тестовая керамическая ваза</name>
+        <price>1200</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1764139750_96749439.jpg</picture>
+        <description>Керамическая ваза для цветов.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">10</param>
+        <param name="Высота, см">18</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
