@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовая студия массажа</name>
+    <company>ООО «Тестовая студия»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="14">Подарочные сертификаты</category>
+    </categories>
+    <offers>
+      <offer id="GIFTCARDMAX001" available="true">
+        <categoryId>14</categoryId>
+        <name>Тестовый бумажный сертификат в SPA на 5000 рублей</name>
+        <price>4500</price>
+        <oldprice>5000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/49/1770390975_41616949.jpg</picture>
+        <description>Бумажный подарочный сертификат номиналом 5000 рублей на услуги студии массажа.</description>
+        <param name="Вид сертификата">На усуги или товары</param>
+        <param name="Вид поставки">материальный носитель</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="GIFTCARDMIN001">
+        <categoryId>14</categoryId>
+        <name>Тестовый электронный сертификат на массаж 90 минут</name>
+        <price>3500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/50/1746213531_76360950.jpg</picture>
+        <description>Электронный подарочный сертификат на один сеанс массажа продолжительностью 90 минут.</description>
+        <param name="Вид сертификата">На услугу или товары</param>
+        <param name="Вид поставки">электронный ключ</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
