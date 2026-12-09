@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-09T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин оптовых цветов</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="37">Цветы оптом</category>
+    </categories>
+    <offers>
+      <offer id="WHOLESALEMAX001" available="true">
+        <categoryId>37</categoryId>
+        <name>Тестовая одноголовая роза «Ред Наоми», упаковка 10 шт.</name>
+        <price>150</price>
+        <oldprice>180</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1791205568_49826490.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/51/1791205571_53082151.jpg</picture>
+        <description>Красные одноголовые розы в оптовой упаковке.</description>
+        <param name="Высота, см">60</param>
+        <quantity_in_package>10</quantity_in_package>
+        <qty>50</qty>
+        <minorder>10</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый питомник»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="WHOLESALEMIN001">
+        <categoryId>37</categoryId>
+        <name>Тестовая красная одноголовая роза, упаковка 10 шт.</name>
+        <price>130</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1791205568_49826490.jpg</picture>
+        <description>Красные одноголовые розы, 10 цветов в упаковке.</description>
+        <param name="Высота, см">50</param>
+        <quantity_in_package>10</quantity_in_package>
+        <qty>10</qty>
+        <minorder>10</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
