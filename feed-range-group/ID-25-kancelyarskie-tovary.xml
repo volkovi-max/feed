@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин канцтоваров</name>
+    <company>ООО «Тестовая канцелярия»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="25">Канцелярские товары</category>
+    </categories>
+    <offers>
+      <offer id="STATIONERYMAX001" available="true">
+        <categoryId>25</categoryId>
+        <name>Тестовый блокнот A5 в картонной обложке</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1729575788_38772239.jpg</picture>
+        <description>Блокнот формата A5 для заметок и списков.</description>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">14.8</param>
+        <param name="Высота, см">21</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая канцелярия»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="STATIONERYMIN001">
+        <categoryId>25</categoryId>
+        <name>Тестовый блокнот A5 для заметок</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1729575788_38772239.jpg</picture>
+        <description>Бумажный блокнот формата A5.</description>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">14.8</param>
+        <param name="Высота, см">21</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
