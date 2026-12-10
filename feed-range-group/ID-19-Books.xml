@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый книжный магазин</name>
+    <company>ООО «Тестовый издатель»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="19">Книги</category>
+    </categories>
+    <offers>
+      <offer id="BOOKMAX001" available="true">
+        <categoryId>19</categoryId>
+        <name>Тестовая книга «Маленький принц», подарочное издание</name>
+        <price>1920</price>
+        <oldprice>2400</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/13/1776769735_76519113.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/86/1776769736_82405586.jpg</picture>
+        <description>Иллюстрированное издание сказки «Маленький принц» в твёрдом переплёте.</description>
+        <author>Антуан де Сент-Экзюпери</author>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">17</param>
+        <param name="Высота, см">24</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый издатель»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="BOOKMIN001">
+        <categoryId>19</categoryId>
+        <name>Тестовая книга «Маленький принц»</name>
+        <price>1500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/13/1776769735_76519113.jpg</picture>
+        <description>Печатное издание сказки «Маленький принц».</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
