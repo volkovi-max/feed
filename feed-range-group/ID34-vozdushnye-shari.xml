@@ -17,7 +17,6 @@
         <description>Фонтан из фольгированных шаров в форме звёзд и сердец с грузиком.</description>
         <param name="Ширина, см">100</param>
         <param name="Высота, см">160</param>
-        <param name="type_of_balls">7</param>
         <qty>12</qty>
         <minorder>1</minorder>
         <country_of_origin>RU</country_of_origin>
