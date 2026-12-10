@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин зоотоваров</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="18">Зоотовары</category>
+    </categories>
+    <offers>
+      <offer id="PETMAX001" available="true">
+        <categoryId>18</categoryId>
+        <name>Тестовая плетёная лежанка для кошки с подушкой</name>
+        <price>2880</price>
+        <oldprice>3600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/98/1755788682_76941698.jpg</picture>
+        <description>Плетёная лежанка для кошки с мягкой съёмной подушкой.</description>
+        <material>Бумажная лоза, текстиль</material>
+        <param name="Ширина, см">45</param>
+        <param name="Высота, см">16</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PETMIN001">
+        <categoryId>18</categoryId>
+        <name>Тестовая плетёная лежанка для кошки</name>
+        <price>2500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <description>Плетёная лежанка для отдыха кошки.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
