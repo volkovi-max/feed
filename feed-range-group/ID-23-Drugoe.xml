@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин сувениров</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="23">Другое</category>
+    </categories>
+    <offers>
+      <offer id="OTHERMAX001" available="true">
+        <categoryId>23</categoryId>
+        <name>Тестовая сувенирная коробочка с откидной крышкой</name>
+        <price>960</price>
+        <oldprice>1200</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/37/Box_for_small_items_1.jpg</picture>
+        <description>Небольшая настольная коробочка для памятных мелочей.</description>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">8</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="OTHERMIN001">
+        <categoryId>23</categoryId>
+        <name>Тестовая коробочка для мелочей</name>
+        <price>750</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/37/Box_for_small_items_1.jpg</picture>
+        <description>Коробочка с крышкой для хранения небольших предметов.</description>
+        <param name="Ширина, см">15</param>
+        <param name="Высота, см">7</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
