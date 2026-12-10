@@ -1,44 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09T12:00:00+07:00">
+<yml_catalog date="2026-12-10T12:00:00+07:00">
   <shop>
-    <name>Тестовая мастерская аксессуаров</name>
-    <company>ООО «Тестовая мастерская»</company>
+    <name>Тестовый магазин одежды</name>
+    <company>ООО «Тестовый магазин»</company>
     <url>https://flowwow.com/</url>
     <categories>
-      <category id="20">Аксессуары</category>
+      <category id="26">Одежда</category>
     </categories>
     <offers>
-      <offer id="ACCESSORYMAX001" available="true">
-        <categoryId>20</categoryId>
-        <name>Тестовая плетёная сумка из хлопкового шнура</name>
+      <offer id="CLOTHINGMAX001" available="true">
+        <categoryId>26</categoryId>
+        <name>Тестовая женская хлопковая футболка оверсайз</name>
         <price>2400</price>
         <oldprice>3000</oldprice>
-        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/32/1760446154_68809632.jpg</picture>
-        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1760446154_39029330.jpg</picture>
-        <description>Плетёная сумка с ручками для повседневного использования.</description>
-        <material>Хлопковый шнур</material>
-        <param name="Ширина, см">34</param>
-        <param name="Высота, см">30</param>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/18/1772281872_92307418.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/44/1771500929_40005444.jpg</picture>
+        <description>Женская футболка свободного кроя с круглым вырезом.</description>
+        <gender>женщина</gender>
+        <material>Хлопок</material>
         <qty>12</qty>
         <minorder>1</minorder>
         <delivery>false</delivery>
         <country_of_origin>RU</country_of_origin>
-        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <manufacturer>ООО «Тестовая швейная мастерская»</manufacturer>
         <adult>false</adult>
         <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
         <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
         <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
         <compliance_document type="4"/>
       </offer>
-      <offer id="ACCESSORYMIN001">
-        <categoryId>20</categoryId>
-        <name>Тестовая сумка из хлопкового шнура с мешочком</name>
-        <price>1900</price>
-        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/73/1747491894_78263373.jpg</picture>
-        <description>Плетёная сумка с внутренним мешочком.</description>
-        <material>Хлопковый шнур, кожа</material>
-        <param name="Ширина, см">30</param>
-        <param name="Высота, см">27</param>
+      <offer id="CLOTHINGMIN001">
+        <categoryId>26</categoryId>
+        <name>Тестовая женская базовая футболка</name>
+        <price>1800</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/18/1772281872_92307418.jpg</picture>
+        <description>Женская футболка с коротким рукавом.</description>
+        <gender>женщина</gender>
         <qty>1</qty>
         <minorder>1</minorder>
         <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
