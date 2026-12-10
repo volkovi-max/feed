@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин товаров для праздника</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="16">Товары для праздника</category>
+      <category id="232">Оформление цветами</category>
+    </categories>
+    <offers>
+      <offer id="PARTYMAX001" available="true">
+        <categoryId>16</categoryId>
+        <name>Тестовый подарочный пакет-коробка с ручками</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/69/1794060145_65370769.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/20/1794060149_19301820.jpg</picture>
+        <description>Подарочная упаковка из плотного картона с ручками.</description>
+        <material>Картон</material>
+        <param name="Ширина, см">22</param>
+        <param name="Высота, см">26</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая упаковка»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PARTYMIN001">
+        <categoryId>16</categoryId>
+        <name>Тестовый картонный пакет для подарка</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/69/1794060145_65370769.jpg</picture>
+        <description>Картонный пакет для упаковки небольшого подарка.</description>
+        <material>Картон</material>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">22</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="PARTYMAX002" available="true">
+        <categoryId>232</categoryId>
+        <name>Тестовое оформление стола розами и эвкалиптом</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/27/1620225550_37168527.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/78/1620225550_45703178.jpg</picture>
+        <description>Цветочная композиция из роз и эвкалипта для оформления праздничного стола.</description>
+        <param name="Ширина, см">22</param>
+        <param name="Высота, см">26</param>
+        <consist name="Роза" unit="шт">15</consist>
+        <consist name="Эвкалипт" unit="шт">5</consist>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая цветочная мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PARTYMIN002">
+        <categoryId>232</categoryId>
+        <name>Тестовая цветочная композиция для оформления</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/27/1620225550_37168527.jpg</picture>
+        <description>Композиция из роз и эвкалипта для оформления мероприятия.</description>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">22</param>
+        <consist name="Роза" unit="шт">15</consist>
+        <consist name="Эвкалипт" unit="шт">5</consist>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+     </offer>
+    </offers>
+  </shop>
+</yml_catalog>
