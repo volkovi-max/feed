@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин зоотоваров</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="18">Зоотовары</category>
+    </categories>
+    <offers>
+      <offer id="PET-SDEK-001" available="true">
+        <categoryId>18</categoryId>
+        <name>Тестовая лежанка для кошки с доставкой СДЭК</name>
+        <price>2880</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <description>Плетёная лежанка для кошки со съёмной мягкой подушкой.</description>
+        <material>Бумажная лоза, текстиль</material>
+        <param name="baloon_type">4</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>true</delivery>
+        <weight>0.8</weight>
+        <param name="Длина, см">45</param>
+        <param name="Ширина, см">35</param>
+        <param name="Высота, см">16</param>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="4"/>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
