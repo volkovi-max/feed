@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовая мастерская игрушек</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="22">Хендмейд и хобби</category>
+    </categories>
+    <offers>
+      <offer id="HOBBYMAX001" available="true">
+        <categoryId>22</categoryId>
+        <name>Тестовая вязаная овечка ручной работы</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/61/1640002988_68488961.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/43/1640002989_42438443.jpg</picture>
+        <description>Мягкая игрушка в виде овечки, связанная вручную.</description>
+        <material>Пряжа, полиэстер</material>
+        <param name="Ширина, см">15</param>
+        <param name="Высота, см">28</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="HOBBYMIN001">
+        <categoryId>22</categoryId>
+        <name>Тестовая мягкая игрушка «Овечка»</name>
+        <price>1700</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/61/1640002988_68488961.jpg</picture>
+        <description>Вязаная игрушка ручной работы.</description>
+        <material>Пряжа, полиэстер</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">22</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
