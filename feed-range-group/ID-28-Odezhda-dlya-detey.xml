@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин детской одежды</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="28">Одежда для детей</category>
+    </categories>
+    <offers>
+      <offer id="KIDSCLOTHINGMAX001" available="true">
+        <categoryId>28</categoryId>
+        <name>Тестовое хлопковое боди для новорождённых с принтом</name>
+        <price>960</price>
+        <oldprice>1200</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/c/c9/Onesie.png</picture>
+        <description>Детское боди с короткими рукавами и застёжкой на кнопках.</description>
+        <gender>новорожденные</gender>
+        <material>Хлопок</material>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="KIDSCLOTHINGMIN001">
+        <categoryId>28</categoryId>
+        <name>Тестовое боди для новорождённых</name>
+        <price>750</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/c/c9/Onesie.png</picture>
+        <description>Боди для новорождённых с застёжкой на кнопках.</description>
+        <gender>новорожденные</gender>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
