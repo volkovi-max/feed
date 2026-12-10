@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовый офлайн-магазин</name>
+    <company>ООО «Тестовый магазин»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="43">Офлайн-магазин Флаувау</category>
+    </categories>
+    <offers>
+      <offer id="OFFLINEMAX001" available="true">
+        <categoryId>43</categoryId>
+        <name>Тестовый набор женских хлопковых носков, 2 пары</name>
+        <price>640</price>
+        <oldprice>800</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/31/Socks%2C_pair%2C_woman%27s_%28AM_2000.68.5-1%29.jpg</picture>
+        <description>Две пары женских хлопковых носков в одной упаковке.</description>
+        <consist name="Пара женских носков" unit="шт">2</consist>
+        <param name="Состав">Хлопок, полиамид, эластан.</param>
+        <gender>женщина</gender>
+        <param name="Ширина, см">10</param>
+        <param name="Высота, см">24</param>
+        <quantity_in_package>2</quantity_in_package>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая текстильная фабрика»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="OFFLINEMIN001">
+        <categoryId>43</categoryId>
+        <name>Тестовые хлопковые носки, 1 пара</name>
+        <price>350</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/31/Socks%2C_pair%2C_woman%27s_%28AM_2000.68.5-1%29.jpg</picture>
+        <description>Одна пара хлопковых носков.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <manufacturer>ООО «Тестовая текстильная фабрика»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
