@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовая кондитерская</name>
+    <company>Тестовая мастерская</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="3">Кондитерские и пекарни</category>
+    </categories>
+    <offers>
+      <offer id="BAKERYMAXORD001">
+        <categoryId>3</categoryId>
+        <name>Бенто-торт «Максимум 3 в заказе»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Тестовый шоколадный бенто-торт с ограничением количества в заказе.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки.</param>
+        <production_time>120</production_time>
+        <minorder>1</minorder>
+        <maxorder>3</maxorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
