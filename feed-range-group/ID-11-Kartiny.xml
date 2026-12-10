@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-10T12:00:00+07:00">
+  <shop>
+    <name>Тестовая художественная мастерская</name>
+    <company>ООО «Тестовая мастерская»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="11">Картины</category>
+    </categories>
+    <offers>
+      <offer id="ARTMAX001" available="true">
+        <categoryId>11</categoryId>
+        <name>Тестовая репродукция «Абстракция» на холсте</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/99/1652961765_62960499.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/57/1652961765_12561157.jpg</picture>
+        <description>Репродукция абстрактной картины на холсте.</description>
+        <author>Иван Тестов</author>
+        <original>репродукция</original>
+        <material>Холст</material>
+        <param name="Ширина, см">55</param>
+        <param name="Высота, см">46</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="ARTMIN001">
+        <categoryId>11</categoryId>
+        <name>Тестовая авторская картина «Абстракция»</name>
+        <price>7000</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/99/1652961765_62960499.jpg</picture>
+        <description>Абстрактная картина, написанная акрилом на холсте.</description>
+        <author>Иван Тестов</author>
+        <original>оригинал</original>
+        <material>Холст, акрил</material>
+        <param name="Ширина, см">55</param>
+        <param name="Высота, см">46</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
