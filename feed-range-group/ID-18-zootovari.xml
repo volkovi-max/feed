@@ -19,6 +19,7 @@
         <material>Бумажная лоза, текстиль</material>
         <param name="Ширина, см">45</param>
         <param name="Высота, см">16</param>
+        <param name="baloon_type">4</param>
         <qty>12</qty>
         <minorder>1</minorder>
         <delivery>false</delivery>
