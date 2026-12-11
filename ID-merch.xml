@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-04T12:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин Flowwow</name>
+    <company>ООО «Тестовые цветы»</company>
+    <url>https://flowwow.com/</url>
+    <categories>
+      <category id="45">Мерч</category>
+    </categories>
+    <offers>
+      <offer id="MERCH-1-max" available="true">
+        <url>https://flowwow.com/flowers/</url>
+        <categoryId>45</categoryId>
+        <name>Головной убор макс</name>
+        <currencyId>RUR</currencyId>
+        <price>4900</price>
+        <oldprice>5500</oldprice>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <description>Модный мерч.</description>
+        <param name="Ширина, см">30</param>
+        <param name="Высота, см">45</param>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовые цветы»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/> 
+        <delivery>false</delivery>
+        <qty>12</qty>
+        <minorder>2</minorder>
+        <adult>false</adult>
+      </offer>
+       <offer id="MERCH-1-min" available="true">
+        <url>https://flowwow.com/flowers/</url>
+        <categoryId>45</categoryId>
+        <name>Головной убор мин</name>
+        <currencyId>RUR</currencyId>
+        <price>4900</price>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <description>Модный мерч.</description>
+        <param name="Ширина, см">30</param>
+        <param name="Высота, см">45</param>
+        <compliance_document type="4"/> 
+        <qty>12</qty>
+        <minorder>2</minorder>
+        <adult>false</adult>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
+    
