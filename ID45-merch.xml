@@ -21,6 +21,7 @@
         <param name="Высота, см">45</param>
         <country_of_origin>RU</country_of_origin>
         <manufacturer>ООО «Тестовые цветы»</manufacturer>
+        <material>хлопок</material>
         <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
         <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
         <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
@@ -40,6 +41,7 @@
         <description>Модный мерч.</description>
         <param name="Ширина, см">30</param>
         <param name="Высота, см">45</param>
+        <material>хлопок</material>
         <compliance_document type="4"/> 
         <qty>12</qty>
         <minorder>2</minorder>
