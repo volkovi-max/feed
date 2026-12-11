@@ -18,12 +18,9 @@
         <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/65/1764949054_61518665.jpg</picture>
         <description>Крем для ежедневного ухода за кожей рук.</description>
         <param name="Состав">Вода, глицерин, масло ши, пантенол.</param>
-        <param name="Ширина, см">5</param>
-        <param name="Высота, см">12</param>
-        <param name="Длина, см">4</param>
         <qty>12</qty>
         <minorder>1</minorder>
-        <delivery>true</delivery>
+        <delivery>false</delivery>
         <country_of_origin>RU</country_of_origin>
         <manufacturer>ООО «Тестовая косметика»</manufacturer>
         <adult>false</adult>
