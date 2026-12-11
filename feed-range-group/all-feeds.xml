@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-11T00:00:00+07:00">
+  <shop>
+    <name>Тестовый магазин Flowwow</name>
+    <company>Flowwow QA</company>
+    <url>https://flowwow.com/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Цветы</category>
+      <category id="3">Кондитерские и пекарни</category>
+      <category id="6">Магазины чая и кофе</category>
+      <category id="8">Украшения</category>
+      <category id="10">Косметика и парфюмерия</category>
+      <category id="11">Картины</category>
+      <category id="14">Подарочные сертификаты</category>
+      <category id="16">Товары для праздника</category>
+      <category id="17">Декор</category>
+      <category id="18">Зоотовары</category>
+      <category id="19">Книги</category>
+      <category id="20">Аксессуары</category>
+      <category id="21">Посуда</category>
+      <category id="22">Хендмейд и хобби</category>
+      <category id="23">Другое</category>
+      <category id="24">Для дома</category>
+      <category id="25">Канцелярские товары</category>
+      <category id="26">Одежда</category>
+      <category id="27">Обувь</category>
+      <category id="28">Одежда для детей</category>
+      <category id="29">Съедобные букеты</category>
+      <category id="30">Вкусные наборы</category>
+      <category id="34">Воздушные шары</category>
+      <category id="35">Товары 18+</category>
+      <category id="37">Цветы оптом</category>
+      <category id="43">Офлайн-магазин Флаувау</category>
+      <category id="78">Шоколад</category>
+      <category id="103">Комнатные растения</category>
+      <category id="232">Оформление цветами</category>
+    </categories>
+    <offers>
+      <offer id="FLOWERSFULL001" available="true">
+        <url>https://flowwow.com/flowers/</url>
+        <categoryId>1</categoryId>
+        <name>Макс поля цветы</name>
+        <currencyId>RUR</currencyId>
+        <price>4900</price>
+        <oldprice>5500</oldprice>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <description>Букет из одиннадцати роз с лентой.</description>
+        <param name="Ширина, см">30</param>
+        <param name="Высота, см">45</param>
+        <consist name="Роза" unit="шт">11</consist>
+        <consist name="Лента" unit="шт">1</consist>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовые цветы»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>  
+        <qty>12</qty>
+        <minorder>2</minorder>
+        <adult>false</adult>
+      </offer>
+      <offer id="FLOWERSFULL002" available="true">
+        <categoryId>1</categoryId>
+        <name>Мин поля цветы</name>
+        <price>3500</price>
+        <picture>https://content3.flowwow-images.com/data/flowers/524x524/62/1738824866_65837362.jpg</picture>
+        <param name="Ширина, см">25</param>
+        <param name="Высота, см">40</param>
+        <consist name="Роза" unit="шт">7</consist>
+        <description>Букет из одиннадцати роз с лентой.</description>
+        <compliance_document type="4"/>  
+        <minorder>1</minorder>
+        <qty>12</qty>
+      </offer>
+      <offer id="COSMETICMAX001" available="true">
+        <categoryId>10</categoryId>
+        <name>Тестовый крем для рук с маслом ши, 50 мл</name>
+        <price>640</price>
+        <oldprice>800</oldprice>
+        <weight>0.08</weight>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/37/1782045701_95365937.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/65/1764949054_61518665.jpg</picture>
+        <description>Крем для ежедневного ухода за кожей рук.</description>
+        <param name="Состав">Вода, глицерин, масло ши, пантенол.</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая косметика»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="COSMETICMIN001">
+        <categoryId>10</categoryId>
+        <name>Тестовый увлажняющий крем для рук, 30 мл</name>
+        <price>390</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/37/1782045701_95365937.jpg</picture>
+        <description>Увлажняющий крем для рук в тюбике.</description>
+        <param name="Состав">Вода, глицерин, пантенол.</param>
+        <weight>0.05</weight>
+        <param name="Ширина, см">4</param>
+        <param name="Высота, см">10</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="ARTMAX001" available="true">
+        <categoryId>11</categoryId>
+        <name>Тестовая репродукция «Абстракция» на холсте</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/99/1652961765_62960499.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/57/1652961765_12561157.jpg</picture>
+        <description>Репродукция абстрактной картины на холсте.</description>
+        <author>Иван Тестов</author>
+        <original>репродукция</original>
+        <material>Холст</material>
+        <param name="Ширина, см">55</param>
+        <param name="Высота, см">46</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="ARTMIN001">
+        <categoryId>11</categoryId>
+        <name>Тестовая авторская картина «Абстракция»</name>
+        <price>7000</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/99/1652961765_62960499.jpg</picture>
+        <description>Абстрактная картина, написанная акрилом на холсте.</description>
+        <author>Иван Тестов</author>
+        <original>оригинал</original>
+        <material>Холст, акрил</material>
+        <param name="Ширина, см">55</param>
+        <param name="Высота, см">46</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="GIFTCARDMAX001" available="true">
+        <categoryId>14</categoryId>
+        <name>Тестовый бумажный сертификат в SPA на 5000 рублей</name>
+        <price>4500</price>
+        <oldprice>5000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/49/1770390975_41616949.jpg</picture>
+        <description>Бумажный подарочный сертификат номиналом 5000 рублей на услуги студии массажа.</description>
+        <param name="Вид сертификата">На услугу или товары</param>
+        <param name="Вид поставки">материальный носитель</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="GIFTCARDMIN001">
+        <categoryId>14</categoryId>
+        <name>Тестовый электронный сертификат на массаж 90 минут</name>
+        <price>3500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/50/1746213531_76360950.jpg</picture>
+        <description>Электронный подарочный сертификат на один сеанс массажа продолжительностью 90 минут.</description>
+        <param name="Вид сертификата">На услугу или товары</param>
+        <param name="Вид поставки">электронный ключ</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="PARTYMAX001" available="true">
+        <categoryId>16</categoryId>
+        <name>Тестовый подарочный пакет-коробка с ручками</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/69/1794060145_65370769.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/20/1794060149_19301820.jpg</picture>
+        <description>Подарочная упаковка из плотного картона с ручками.</description>
+        <material>Картон</material>
+        <param name="Ширина, см">22</param>
+        <param name="Высота, см">26</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая упаковка»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PARTYMIN001">
+        <categoryId>16</categoryId>
+        <name>Тестовый картонный пакет для подарка</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/69/1794060145_65370769.jpg</picture>
+        <description>Картонный пакет для упаковки небольшого подарка.</description>
+        <material>Картон</material>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">22</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="PARTYMAX002" available="true">
+        <categoryId>232</categoryId>
+        <name>Тестовое оформление стола розами и эвкалиптом</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/27/1620225550_37168527.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/78/1620225550_45703178.jpg</picture>
+        <description>Цветочная композиция из роз и эвкалипта для оформления праздничного стола.</description>
+        <param name="Ширина, см">22</param>
+        <param name="Высота, см">26</param>
+        <consist name="Роза" unit="шт">15</consist>
+        <consist name="Эвкалипт" unit="шт">5</consist>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая цветочная мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PARTYMIN002">
+        <categoryId>232</categoryId>
+        <name>Тестовая цветочная композиция для оформления</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/27/1620225550_37168527.jpg</picture>
+        <description>Композиция из роз и эвкалипта для оформления мероприятия.</description>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">22</param>
+        <consist name="Роза" unit="шт">15</consist>
+        <consist name="Эвкалипт" unit="шт">5</consist>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+     </offer>
+      <offer id="DECORMAX001" available="true">
+        <categoryId>17</categoryId>
+        <name>Тестовая терракотовая ваза ручной работы</name>
+        <price>3200</price>
+        <oldprice>4000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/29/1766926161_21626929.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1766926161_11857990.jpg</picture>
+        <description>Керамическая ваза с глазурью для интерьерных композиций.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">14</param>
+        <param name="Высота, см">24</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="DECORMIN001">
+        <categoryId>17</categoryId>
+        <name>Тестовая керамическая ваза</name>
+        <price>1200</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1764139750_96749439.jpg</picture>
+        <description>Керамическая ваза для цветов.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">10</param>
+        <param name="Высота, см">18</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="PETMAX001" available="true">
+        <categoryId>18</categoryId>
+        <name>Тестовая плетёная лежанка для кошки с подушкой</name>
+        <price>2880</price>
+        <oldprice>3600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/98/1755788682_76941698.jpg</picture>
+        <description>Плетёная лежанка для кошки с мягкой съёмной подушкой.</description>
+        <material>Бумажная лоза, текстиль</material>
+        <param name="Ширина, см">45</param>
+        <param name="Высота, см">16</param>
+        <param name="baloon_type">4</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PETMIN001">
+        <categoryId>18</categoryId>
+        <name>Тестовая плетёная лежанка для кошки</name>
+        <price>2500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <description>Плетёная лежанка для отдыха кошки.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="BOOKMAX001" available="true">
+        <categoryId>19</categoryId>
+        <name>Тестовая книга «Маленький принц», подарочное издание</name>
+        <price>1920</price>
+        <oldprice>2400</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/13/1776769735_76519113.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/86/1776769736_82405586.jpg</picture>
+        <description>Иллюстрированное издание сказки «Маленький принц» в твёрдом переплёте.</description>
+        <author>Антуан де Сент-Экзюпери</author>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">17</param>
+        <param name="Высота, см">24</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый издатель»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="BOOKMIN001">
+        <categoryId>19</categoryId>
+        <name>Тестовая книга «Маленький принц»</name>
+        <price>1500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/13/1776769735_76519113.jpg</picture>
+        <description>Печатное издание сказки «Маленький принц».</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="ACCESSORYMAX001" available="true">
+        <categoryId>20</categoryId>
+        <name>Тестовая плетёная сумка из хлопкового шнура</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/32/1760446154_68809632.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1760446154_39029330.jpg</picture>
+        <description>Плетёная сумка с ручками для повседневного использования.</description>
+        <material>Хлопковый шнур</material>
+        <param name="Ширина, см">34</param>
+        <param name="Высота, см">30</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="ACCESSORYMIN001">
+        <categoryId>20</categoryId>
+        <name>Тестовая сумка из хлопкового шнура с мешочком</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/73/1747491894_78263373.jpg</picture>
+        <description>Плетёная сумка с внутренним мешочком.</description>
+        <material>Хлопковый шнур, кожа</material>
+        <param name="Ширина, см">30</param>
+        <param name="Высота, см">27</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="DISHMAX001" available="true">
+        <categoryId>21</categoryId>
+        <name>Тестовая глазурованная кружка ручной работы</name>
+        <price>1200</price>
+        <oldprice>1500</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1795711299_54712630.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/87/1795711300_43391387.jpg</picture>
+        <description>Керамическая кружка с ручкой и глазурованной поверхностью.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">9</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая керамика»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="DISHMIN001">
+        <categoryId>21</categoryId>
+        <name>Тестовая керамическая кружка</name>
+        <price>850</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1795711299_54712630.jpg</picture>
+        <description>Керамическая кружка для чая и кофе.</description>
+        <material>Керамика</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">9</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="HOBBYMAX001" available="true">
+        <categoryId>22</categoryId>
+        <name>Тестовая вязаная овечка ручной работы</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/61/1640002988_68488961.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/43/1640002989_42438443.jpg</picture>
+        <description>Мягкая игрушка в виде овечки, связанная вручную.</description>
+        <material>Пряжа, полиэстер</material>
+        <param name="Ширина, см">15</param>
+        <param name="Высота, см">28</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="HOBBYMIN001">
+        <categoryId>22</categoryId>
+        <name>Тестовая мягкая игрушка «Овечка»</name>
+        <price>1700</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/61/1640002988_68488961.jpg</picture>
+        <description>Вязаная игрушка ручной работы.</description>
+        <material>Пряжа, полиэстер</material>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">22</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="OTHERMAX001" available="true">
+        <categoryId>23</categoryId>
+        <name>Тестовая сувенирная коробочка с откидной крышкой</name>
+        <price>960</price>
+        <oldprice>1200</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/37/Box_for_small_items_1.jpg</picture>
+        <description>Небольшая настольная коробочка для памятных мелочей.</description>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">8</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="OTHERMIN001">
+        <categoryId>23</categoryId>
+        <name>Тестовая коробочка для мелочей</name>
+        <price>750</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/37/Box_for_small_items_1.jpg</picture>
+        <description>Коробочка с крышкой для хранения небольших предметов.</description>
+        <param name="Ширина, см">15</param>
+        <param name="Высота, см">7</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="HOMEMAX001" available="true">
+        <categoryId>24</categoryId>
+        <name>Тестовый льняной плед с хлопком 125 × 185 см</name>
+        <price>3920</price>
+        <oldprice>4900</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/63/1782023593_96477463.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/17/1782023599_91505617.jpg</picture>
+        <description>Тканый плед из льна и хлопка для дивана или кресла.</description>
+        <material>Лён, хлопок</material>
+        <param name="Ширина, см">125</param>
+        <param name="Высота, см">185</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="HOMEMIN001">
+        <categoryId>24</categoryId>
+        <name>Тестовый тканый плед 125 × 185 см</name>
+        <price>3200</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/63/1782023593_96477463.jpg</picture>
+        <description>Тканый плед из смеси льна и хлопка.</description>
+        <material>Лён, хлопок</material>
+        <param name="Ширина, см">125</param>
+        <param name="Высота, см">185</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="STATIONERYMAX001" available="true">
+        <categoryId>25</categoryId>
+        <name>Тестовый блокнот A5 в картонной обложке</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1729575788_38772239.jpg</picture>
+        <description>Блокнот формата A5 для заметок и списков.</description>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">14.8</param>
+        <param name="Высота, см">21</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая канцелярия»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="STATIONERYMIN001">
+        <categoryId>25</categoryId>
+        <name>Тестовый блокнот A5 для заметок</name>
+        <price>350</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/39/1729575788_38772239.jpg</picture>
+        <description>Бумажный блокнот формата A5.</description>
+        <material>Бумага, картон</material>
+        <param name="Ширина, см">14.8</param>
+        <param name="Высота, см">21</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="CLOTHINGMAX001" available="true">
+        <categoryId>26</categoryId>
+        <name>Тестовая женская хлопковая футболка оверсайз</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/18/1772281872_92307418.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/44/1771500929_40005444.jpg</picture>
+        <description>Женская футболка свободного кроя с круглым вырезом.</description>
+        <gender>женщина</gender>
+        <material>Хлопок</material>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая швейная мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="CLOTHINGMIN001">
+        <categoryId>26</categoryId>
+        <name>Тестовая женская базовая футболка</name>
+        <price>1800</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/18/1772281872_92307418.jpg</picture>
+        <description>Женская футболка с коротким рукавом.</description>
+        <gender>женщина</gender>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="SHOESMAX001" available="true">
+        <categoryId>27</categoryId>
+        <name>Тестовые мужские текстильные кеды</name>
+        <price>3200</price>
+        <oldprice>4000</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/a/a6/Converse_Jack_Purcell_sneakers_on_white_canvas.jpg</picture>
+        <description>Мужские кеды со шнуровкой и резиновой подошвой.</description>
+        <gender>мужчина</gender>
+        <material>Текстиль, резина</material>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая обувная фабрика»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="SHOESMIN001">
+        <categoryId>27</categoryId>
+        <name>Тестовые мужские кеды на шнуровке</name>
+        <price>2500</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/a/a6/Converse_Jack_Purcell_sneakers_on_white_canvas.jpg</picture>
+        <description>Мужские кеды для повседневной носки.</description>
+        <gender>мужчина</gender>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="KIDSCLOTHINGMAX001" available="true">
+        <categoryId>28</categoryId>
+        <name>Тестовое хлопковое боди для новорождённых с принтом</name>
+        <price>960</price>
+        <oldprice>1200</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/c/c9/Onesie.png</picture>
+        <description>Детское боди с короткими рукавами и застёжкой на кнопках.</description>
+        <gender>новорожденные</gender>
+        <material>Хлопок</material>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="KIDSCLOTHINGMIN001">
+        <categoryId>28</categoryId>
+        <name>Тестовое боди для новорождённых</name>
+        <price>750</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/c/c9/Onesie.png</picture>
+        <description>Боди для новорождённых с застёжкой на кнопках.</description>
+        <gender>новорожденные</gender>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="EDIBLEMAX001">
+        <categoryId>29</categoryId>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/24/1730881039_53818424.jpg</picture>
+        <name>Макс фид съедобный букет</name>
+        <price>4000</price>
+        <oldprice>5000</oldprice>
+        <weight>1.5</weight>
+        <description>Фруктовый букет из яблок, апельсинов и нектаринов в декоративной упаковке.</description>
+        <param name="Ширина, см">35</param>
+        <param name="Высота, см">45</param>
+        <production_time>60</production_time>
+        <consist name="Яблоко" unit="шт">3</consist>
+        <consist name="Апельсин" unit="шт">3</consist>
+        <consist name="Нектарин" unit="шт">3</consist>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый магазин»</manufacturer>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>  
+        <adult>false</adult>
+        <minorder>1</minorder>
+      </offer>
+      <offer id="EDIBLEMIN001">
+        <categoryId>29</categoryId>
+        <name>Мин фид съедобный букет</name>
+        <price>2900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/24/1730881039_53818424.jpg</picture>
+        <param name="Ширина, см">25</param>
+        <param name="Высота, см">30</param>
+        <consist name="Яблоко" unit="шт">3</consist>
+        <consist name="Апельсин" unit="шт">3</consist>
+        <production_time>45</production_time>
+        <description>Фруктовый букет из яблок, апельсинов и нектаринов в декоративной упаковке.</description>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <minorder>1</minorder>
+      </offer>
+      <offer id="PLANTMAX001" available="true">
+        <categoryId>103</categoryId>
+        <name>Тестовая орхидея фаленопсис в горшке</name>
+        <price>3200</price>
+        <oldprice>4000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/41/1776337570_43528541.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/62/1776337570_63187962.jpg</picture>
+        <description>Орхидея фаленопсис в прозрачном горшке.</description>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <watering_frequency unit="неделя">1</watering_frequency>
+        <delivery>false</delivery>
+        <param name="Ширина, см">20</param>
+        <param name="Высота, см">55</param>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый питомник»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="PLANTMIN001">
+        <categoryId>103</categoryId>
+        <name>Тестовая орхидея в горшке</name>
+        <price>2500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/41/1776337570_43528541.jpg</picture>
+        <description>Комнатная орхидея в горшке.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <watering_frequency unit="неделя">1</watering_frequency>
+        <param name="Ширина, см">15</param>
+        <param name="Высота, см">45</param>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="TASTYMAX001" available="true">
+        <categoryId>30</categoryId>
+        <name>Тестовый подарочный набор «Три сорта мёда»</name>
+        <price>2000</price>
+        <oldprice>2500</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/95/1775673503_32480995.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/30/1775673503_98861830.jpg</picture>
+        <description>Три баночки мёда в подарочной коробке.</description>
+        <consist name="Цветочный мёд в баночке" unit="шт">1</consist>
+        <consist name="Липовый мёд в баночке" unit="шт">1</consist>
+        <consist name="Гречишный мёд в баночке" unit="шт">1</consist>
+        <param name="Ширина, см">24</param>
+        <param name="Высота, см">9</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая пасека»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="TASTYMIN001">
+        <categoryId>30</categoryId>
+        <name>Тестовый набор «Цветочный и липовый мёд»</name>
+        <price>1500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/95/1775673503_32480995.jpg</picture>
+        <description>Две баночки мёда в подарочной коробке.</description>
+        <consist name="Цветочный мёд в баночке" unit="шт">1</consist>
+        <consist name="Липовый мёд в баночке" unit="шт">1</consist>
+        <param name="Ширина, см">18</param>
+        <param name="Высота, см">9</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="ADULTMAX001" available="true">
+        <categoryId>35</categoryId>
+        <name>Тестовый набор латексных презервативов</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/6/6f/Lifestyles_condom_package.jpg</picture>
+        <description>Латексные презервативы в индивидуальной упаковке.</description>
+        <material>Латекс</material>
+        <param name="Ширина, см">6</param>
+        <param name="Высота, см">6</param>
+        <weight>0.02</weight>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый изготовитель»</manufacturer>
+        <adult>true</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="ADULTMIN001">
+        <categoryId>35</categoryId>
+        <name>Тестовые латексные презервативы</name>
+        <price>350</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/6/6f/Lifestyles_condom_package.jpg</picture>
+        <description>Латексное изделие в индивидуальной упаковке.</description>
+        <material>Латекс</material>
+        <param name="Ширина, см">6</param>
+        <param name="Высота, см">6</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <adult>true</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="WHOLESALEMAX001" available="true">
+        <categoryId>37</categoryId>
+        <name>Тестовая одноголовая роза «Ред Наоми», упаковка 10 шт.</name>
+        <price>150</price>
+        <oldprice>180</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1791205568_49826490.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/51/1791205571_53082151.jpg</picture>
+        <description>Красные одноголовые розы в оптовой упаковке.</description>
+        <param name="Высота, см">60</param>
+        <quantity_in_package>10</quantity_in_package>
+        <qty>50</qty>
+        <minorder>10</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый питомник»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="WHOLESALEMIN001">
+        <categoryId>37</categoryId>
+        <name>Тестовая красная одноголовая роза, упаковка 10 шт.</name>
+        <price>130</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/90/1791205568_49826490.jpg</picture>
+        <description>Красные одноголовые розы, 10 цветов в упаковке.</description>
+        <param name="Высота, см">50</param>
+        <quantity_in_package>10</quantity_in_package>
+        <qty>10</qty>
+        <minorder>10</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="OFFLINEMAX001" available="true">
+        <categoryId>43</categoryId>
+        <name>Тестовый набор женских хлопковых носков, 2 пары</name>
+        <price>640</price>
+        <oldprice>800</oldprice>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/31/Socks%2C_pair%2C_woman%27s_%28AM_2000.68.5-1%29.jpg</picture>
+        <description>Две пары женских хлопковых носков в одной упаковке.</description>
+        <consist name="Пара женских носков" unit="шт">2</consist>
+        <param name="Состав">Хлопок, полиамид, эластан.</param>
+        <gender>женщина</gender>
+        <param name="Ширина, см">10</param>
+        <param name="Высота, см">24</param>
+        <quantity_in_package>2</quantity_in_package>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая текстильная фабрика»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="OFFLINEMIN001">
+        <categoryId>43</categoryId>
+        <name>Тестовые хлопковые носки, 1 пара</name>
+        <price>350</price>
+        <picture>https://upload.wikimedia.org/wikipedia/commons/3/31/Socks%2C_pair%2C_woman%27s_%28AM_2000.68.5-1%29.jpg</picture>
+        <description>Одна пара хлопковых носков.</description>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <manufacturer>ООО «Тестовая текстильная фабрика»</manufacturer>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="TEAMAX001" available="true">
+        <categoryId>6</categoryId>
+        <name>Тестовый чёрный чай с бергамотом</name>
+        <price>480</price>
+        <oldprice>600</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/22/1767011368_59143222.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/41/1767011369_54067241.jpg</picture>
+        <description>Листовой чёрный чай с ароматом бергамота в баночке.</description>
+        <weight>0.04</weight>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая чайная»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="TEAMIN001">
+        <categoryId>6</categoryId>
+        <name>Тестовый чёрный листовой чай</name>
+        <price>390</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/22/1767011368_59143222.jpg</picture>
+        <description>Чёрный листовой чай без добавок.</description>
+        <weight>0.04</weight>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="JEWELRYMAX001" available="true">
+        <categoryId>8</categoryId>
+        <name>Тестовые серьги из полимерной глины «Акцент»</name>
+        <price>1200</price>
+        <oldprice>1500</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/76/1774012995_69521776.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/66/1774012995_28172666.jpg</picture>
+        <description>Пара серёг ручной работы с геометрическим рисунком.</description>
+        <material>Полимерная глина</material>
+        <param name="Ширина, см">2</param>
+        <param name="Высота, см">4</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <delivery>false</delivery>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="JEWELRYMIN001">
+        <categoryId>8</categoryId>
+        <name>Тестовые серьги из полимерной глины</name>
+        <price>900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/76/1774012995_69521776.jpg</picture>
+        <description>Пара серёг ручной работы из полимерной глины.</description>
+        <material>Полимерная глина</material>
+        <param name="Ширина, см">2</param>
+        <param name="Высота, см">4</param>
+        <qty>1</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="BAKERYMAX001" available="true">
+        <categoryId>3</categoryId>
+        <name>Тестовый бенто-торт «Три шоколада»</name>
+        <price>2400</price>
+        <oldprice>3000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/60/1733262172_14535360.jpg</picture>
+        <description>Бенто-торт с шоколадным бисквитом и муссом из трёх видов шоколада.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливочное масло, белый, молочный и тёмный шоколад, сливки, желатин.</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая кондитерская»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>  
+      </offer>
+      <offer id="BAKERYMIN001">
+        <categoryId>3</categoryId>
+        <name>Тестовый бенто-торт «Шоколадный»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Шоколадный бенто-торт с кремом.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки, сливочное масло.</param>
+        <qty>12</qty>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <minorder>1</minorder>
+      </offer>
+      <offer id="BALLOONMAX001" available="true">
+        <categoryId>34</categoryId>
+        <name>Тестовый фонтан «Звёзды и сердца»</name>
+        <price>4800</price>
+        <oldprice>6000</oldprice>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/35/1664544679_84802235.jpg</picture>
+        <description>Фонтан из фольгированных шаров в форме звёзд и сердец с грузиком.</description>
+        <param name="Ширина, см">100</param>
+        <param name="Высота, см">160</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовый магазин»</manufacturer>
+        <adult>false</adult>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+        <compliance_document type="2">https://pub.fsa.gov.ru/rss/certificate/view/654321</compliance_document>
+        <compliance_document type="3">https://nsi.eaeunion.org/portal/registry/555</compliance_document>
+        <compliance_document type="4"/>
+        <gender>дети</gender>
+      </offer>
+      <offer id="BALLOONMIN001">
+        <categoryId>34</categoryId>
+        <name>Тестовый фонтан из фольгированных шаров</name>
+        <price>4500</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/35/1664544679_84802235.jpg</picture>
+        <description>Фонтан из фольгированных шаров с грузиком.</description>
+        <param name="Ширина, см">100</param>
+        <param name="Высота, см">160</param>
+        <qty>12</qty>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="CHOCOSDEK001" available="true">
+        <categoryId>78</categoryId>
+        <name>Тестовый набор шоколада для проверки СДЭК</name>
+        <price>1200</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/33/1755788682_72737233.jpg</picture>
+        <description>Тестовый набор шоколада в коробке для проверки импорта.</description>
+        <param name="Состав">Какао тёртое, сахар, какао-масло.</param>
+        <qty>5</qty>
+        <minorder>1</minorder>
+        <delivery>true</delivery>
+        <weight>0.25</weight>
+        <param name="Длина, см">24</param>
+        <param name="Ширина, см">16</param>
+        <param name="Высота, см">5</param>
+        <country_of_origin>RU</country_of_origin>
+        <manufacturer>ООО «Тестовая мастерская»</manufacturer>
+        <compliance_document type="4"/>
+      </offer>
+      <offer id="BAKERYMAXORD001">
+        <categoryId>3</categoryId>
+        <name>Бенто-торт «Максимум 3 в заказе»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Тестовый шоколадный бенто-торт с ограничением количества в заказе.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки.</param>
+        <production_time>120</production_time>
+        <minorder>1</minorder>
+        <maxorder>3</maxorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="BAKERYTIME001">
+        <categoryId>3</categoryId>
+        <name>Бенто-торт «Изготовление 180 минут»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Тестовый шоколадный бенто-торт, который готовится после заказа.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки.</param>
+        <production_time>180</production_time>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+      <offer id="BAKERYSHELF001">
+        <categoryId>3</categoryId>
+        <name>Бенто-торт «Срок годности 24 часа»</name>
+        <price>1900</price>
+        <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/80/1706858053_10048180.jpg</picture>
+        <description>Тестовый шоколадный бенто-торт с кремом.</description>
+        <weight>0.65</weight>
+        <param name="Ширина, см">12</param>
+        <param name="Высота, см">7</param>
+        <param name="Состав">Мука пшеничная, яйца, сахар, какао, сливки.</param>
+        <production_time>120</production_time>
+        <shelf_life>24</shelf_life>
+        <minorder>1</minorder>
+        <compliance_document type="1">https://pub.fsa.gov.ru/rds/declaration/view/123456</compliance_document>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
+
