@@ -40,6 +40,7 @@
         <param name="Высота, см">40</param>
         <consist name="Роза" unit="шт">7</consist>
         <description>Букет из одиннадцати роз с лентой.</description>
+        <compliance_document type="4"/>  
         <minorder>1</minorder>
         <qty>12</qty>
       </offer>
