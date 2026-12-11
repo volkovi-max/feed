@@ -15,7 +15,7 @@
         <oldprice>5000</oldprice>
         <picture>https://content2.flowwow-images.com/data/flowers/1000x1000/49/1770390975_41616949.jpg</picture>
         <description>Бумажный подарочный сертификат номиналом 5000 рублей на услуги студии массажа.</description>
-        <param name="Вид сертификата">На усуги или товары</param>
+        <param name="Вид сертификата">На услуги или товары</param>
         <param name="Вид поставки">материальный носитель</param>
         <qty>12</qty>
         <minorder>1</minorder>
